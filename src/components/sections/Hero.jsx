@@ -7,19 +7,19 @@ export default function Hero() {
     const slides = [
         {
             title: 'Hola, soy Lucas',
-            subtitle: 'Desarrollador Web apasionado',
+            subtitle: 'Ingeniero de software especializado en backend, QA y sistemas críticos',
             cta: 'Ver mis trabajos',
             ctaLink: '#proyectos',
         },
         {
-            title: '¿Quién soy?',
-            subtitle: 'Estudiante de DAW apasionado por la programación y la tecnología',
-            cta: 'Conóceme mejor',
-            ctaLink: '#sobre-mi',
+            title: 'Java · Spring · React',
+            subtitle: 'Desarrollo aplicaciones end-to-end y modernizo arquitecturas legacy',
+            cta: 'Conoce mi stack',
+            ctaLink: '#skills',
         },
         {
-            title: '¿Tienes un proyecto?',
-            subtitle: 'Estoy disponible para nuevas oportunidades',
+            title: '¿Construimos algo fiable?',
+            subtitle: 'Calidad, trazabilidad y aprendizaje continuo orientados a resultados',
             cta: 'Hablemos',
             ctaLink: '#contacto',
         },
@@ -68,7 +68,7 @@ export default function Hero() {
                         <a href={slide.ctaLink} className="btn-primary inline-block">
                             {slide.cta}
                         </a>
-                        <a href="/Proyecto_Portfolio_Profesional_UI.pdf" download className="btn-secondary inline-block">
+                        <a href="/CV_Lucas_Adrian_Timoc.pdf" download className="btn-secondary inline-block">
                             Descargar CV
                         </a>
                     </div>

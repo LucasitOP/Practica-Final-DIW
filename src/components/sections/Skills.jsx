@@ -5,20 +5,31 @@ export default function Skills() {
         {
             category: 'Frontend',
             skills: [
-                { name: 'React', level: 90 },
-                { name: 'JavaScript', level: 85 },
-                { name: 'Tailwind CSS', level: 88 },
-                { name: 'HTML & CSS', level: 95 },
-                { name: 'Vite', level: 85 },
+                { name: 'JavaScript', level: 88 },
+                { name: 'React', level: 88 },
+                { name: 'HTML & CSS', level: 92 },
+                { name: 'Vue', level: 72 },
+                { name: 'Angular', level: 70 },
             ],
         },
         {
             category: 'Backend',
             skills: [
-                { name: 'Node.js', level: 80 },
-                { name: 'Express', level: 78 },
-                { name: 'MongoDB', level: 75 },
-                { name: 'PostgreSQL', level: 72 },
+                { name: 'Java 17', level: 88 },
+                { name: 'Spring / Spring Boot', level: 86 },
+                { name: 'Python', level: 82 },
+                { name: 'C / C++', level: 78 },
+                { name: 'Node.js / Express', level: 75 },
+            ],
+        },
+        {
+            category: 'Datos y DevOps',
+            skills: [
+                { name: 'SQL / MariaDB', level: 87 },
+                { name: 'MySQL / PostgreSQL', level: 82 },
+                { name: 'Supabase', level: 78 },
+                { name: 'Git / Maven', level: 90 },
+                { name: 'Docker / Linux', level: 80 },
             ],
         },
         {
@@ -28,6 +39,16 @@ export default function Skills() {
                 { name: 'GitHub', level: 90 },
                 { name: 'VS Code', level: 95 },
                 { name: 'Figma', level: 75 },
+            ],
+        },
+        {
+            category: 'Calidad y análisis',
+            skills: [
+                { name: 'Pruebas End-to-End', level: 88 },
+                { name: 'Control de calidad QA', level: 86 },
+                { name: 'Trazabilidad', level: 84 },
+                { name: 'Documentación técnica', level: 90 },
+                { name: 'Jira / Reportes', level: 82 },
             ],
         },
     ];

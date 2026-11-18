@@ -152,7 +152,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-semibold text-violet-100 mb-1">LinkedIn</h4>
-                                    <a href="https://linkedin.com" className="text-emerald-200 hover:text-violet-100 transition" target="_blank" rel="noopener noreferrer">
+                                    <a href="https://www.linkedin.com/in/lucastimoc" className="text-emerald-200 hover:text-violet-100 transition" target="_blank" rel="noopener noreferrer">
                                         /in/lucastimoc
                                     </a>
                                 </div>
@@ -164,9 +164,31 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-semibold text-violet-100 mb-1">GitHub</h4>
-                                    <a href="https://github.com" className="text-emerald-200 hover:text-violet-100 transition" target="_blank" rel="noopener noreferrer">
-                                        /lucastimoc
+                                    <a href="https://github.com/LucasitOP" className="text-emerald-200 hover:text-violet-100 transition" target="_blank" rel="noopener noreferrer">
+                                        /LucasitOP
                                     </a>
+                                </div>
+                            </div>
+
+                            <div className="flex items-start gap-4">
+                                <div className="w-12 h-12 bg-emerald-300/10 rounded-lg flex items-center justify-center text-emerald-200 text-xl border border-emerald-300/20">
+                                    📱
+                                </div>
+                                <div>
+                                    <h4 className="font-semibold text-violet-100 mb-1">Teléfono</h4>
+                                    <a href="tel:+34654831905" className="text-emerald-200 hover:text-violet-100 transition">
+                                        +34 654 83 19 05
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div className="flex items-start gap-4">
+                                <div className="w-12 h-12 bg-emerald-300/10 rounded-lg flex items-center justify-center text-emerald-200 text-xl border border-emerald-300/20">
+                                    📍
+                                </div>
+                                <div>
+                                    <h4 className="font-semibold text-violet-100 mb-1">Ubicación</h4>
+                                    <p className="text-violet-100/80">Madrid, España</p>
                                 </div>
                             </div>
                         </div>

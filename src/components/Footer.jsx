@@ -9,7 +9,7 @@ export default function Footer() {
                     <div>
                         <h4 className="text-xl font-black mb-4 text-emerald-200 tracking-[0.2em] uppercase">Lucas Timoc</h4>
                         <p className="text-violet-100/75 text-sm leading-relaxed">
-                            Desarrollador web apasionado por crear experiencias digitales excepcionales.
+                            Desarrollador de software especializado en backend, QA y modernización de sistemas.
                         </p>
                     </div>
 
@@ -25,7 +25,7 @@ export default function Footer() {
                             <li><a href="#experiencia" className="hover:text-emerald-200 transition">Experiencia</a></li>
                             <li><a href="#estadisticas" className="hover:text-emerald-200 transition">Estadísticas</a></li>
                             <li><a href="#proyectos" className="hover:text-emerald-200 transition">Proyectos</a></li>
-                            <li><a href="/Proyecto_Portfolio_Profesional_UI.pdf" download className="hover:text-emerald-200 transition">Descargar CV</a></li>
+                            <li><a href="/CV_Lucas_Adrian_Timoc.pdf" download className="hover:text-emerald-200 transition">Descargar CV</a></li>
                         </ul>
                     </div>
 
@@ -33,9 +33,8 @@ export default function Footer() {
                     <div>
                         <h5 className="font-semibold mb-4 text-emerald-200 uppercase tracking-[0.2em] text-sm">Redes Sociales</h5>
                         <div className="space-y-2 text-sm text-violet-100/75">
-                            <a href="https://github.com" className="block hover:text-emerald-200 transition">GitHub</a>
-                            <a href="https://linkedin.com" className="block hover:text-emerald-200 transition">LinkedIn</a>
-                            <a href="https://twitter.com" className="block hover:text-emerald-200 transition">Twitter</a>
+                            <a href="https://github.com/LucasitOP" target="_blank" rel="noopener noreferrer" className="block hover:text-emerald-200 transition">GitHub</a>
+                            <a href="https://www.linkedin.com/in/lucastimoc" target="_blank" rel="noopener noreferrer" className="block hover:text-emerald-200 transition">LinkedIn</a>
                         </div>
                     </div>
 
@@ -44,7 +43,7 @@ export default function Footer() {
                         <h5 className="font-semibold mb-4 text-emerald-200 uppercase tracking-[0.2em] text-sm">Contacto</h5>
                         <div className="space-y-2 text-sm text-violet-100/75">
                             <p>📧 <a href="mailto:lucas.timoc1@gmail.com" className="hover:text-emerald-200 transition">lucas.timoc1@gmail.com</a></p>
-                            <p>📱 +34 123 456 789</p>
+                            <p>📱 <a href="tel:+34654831905" className="hover:text-emerald-200 transition">+34 654 83 19 05</a></p>
                         </div>
                     </div>
                 </div>

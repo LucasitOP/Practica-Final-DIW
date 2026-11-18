@@ -10,22 +10,22 @@ export default function About() {
                 <div className="grid lg:grid-cols-2 gap-12 items-center animate-slideInUp">
                     <div className="retro-card">
                         <p className="text-lg text-violet-100/80 mb-6 leading-relaxed">
-                            Soy un estudiante de Desarrollo de Aplicaciones Web apasionado por la tecnología y la programación, abierto a desarrollar y crear cualquier tipo de proyectos.
+                            Soy desarrollador de software e ingeniero en formación, especializado en pruebas de software, arquitectura backend y optimización de sistemas. Trabajo con Java 17, Spring Boot, React y bases de datos relacionales.
                         </p>
 
                         <p className="text-lg text-violet-100/80 mb-6 leading-relaxed">
-                            Mi objetivo es aprender y crecer profesionalmente con el nuevo mundo que se va actualizando gracias a la IA.
+                            Tengo experiencia en desarrollo end-to-end, testing exhaustivo, depuración, trazabilidad de requisitos y documentación técnica. Me gusta resolver problemas complejos con rigor metodológico y comunicación clara.
                         </p>
 
                         <p className="text-lg text-violet-100/80 mb-8 leading-relaxed">
-                            Especializado en tecnologías modernas del front-end y con experiencia en desarrollo full-stack.
+                            Actualmente continúo mi formación como CFGS en Desarrollo de Aplicaciones Web y aspiro a crecer en entornos donde la calidad, la seguridad y la modernización de sistemas sean esenciales.
                         </p>
 
                         <div className="flex flex-wrap gap-4">
                             <a href="#contacto" className="btn-primary">
                                 Contacta conmigo
                             </a>
-                            <a href="/Proyecto_Portfolio_Profesional_UI.pdf" download className="btn-secondary">
+                            <a href="/CV_Lucas_Adrian_Timoc.pdf" download className="btn-secondary">
                                 Descargar CV
                             </a>
                             <a href="#proyectos" className="btn-secondary">

@@ -4,9 +4,21 @@ export default function Certifications() {
     const certifications = [
         {
             issuer: 'IBM',
-            title: 'Curso de Desarrollo de Software e IA',
-            description: 'Formación especializada en principios de desarrollo de software y aplicaciones de inteligencia artificial. Adquisición de conocimientos en metodologías modernas de desarrollo.',
+            title: 'Software Development and Artificial Intelligence',
+            description: 'Fundamentos de desarrollo de software, inteligencia artificial y metodologías modernas aplicadas a soluciones técnicas.',
             year: '2025',
+        },
+        {
+            issuer: 'Ciberseguridad',
+            title: 'Fundamentos de seguridad y administración de sistemas',
+            description: 'Ciberseguridad, administración de sistemas y aplicación de controles de seguridad en entornos Linux.',
+            year: 'Formación técnica',
+        },
+        {
+            issuer: 'QA',
+            title: 'Validación e integración de sistemas',
+            description: 'Trazabilidad de requisitos, ejecución de casos de prueba, pruebas End-to-End y aceptación, documentación técnica y control de errores.',
+            year: 'Formación técnica',
         },
     ];
 

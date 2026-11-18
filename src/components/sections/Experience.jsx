@@ -3,19 +3,29 @@ import RetroDecorations from '../../components/RetroDecorations';
 export default function Experience() {
     const timeline = [
         {
-            date: '2024 - 2026',
-            title: 'Grado Superior en Desarrollo de Aplicaciones Web',
-            description: 'CFGS 2º DAW • Estudiante de 2º curso especializado en desarrollo web full-stack, aplicaciones de escritorio y diseño de interfaces profesionales.',
+            date: 'Marzo 2026 - Actualmente',
+            title: 'Programador-Investigador · UAH',
+            description: 'Desarrollo y mantenimiento de aplicaciones web end-to-end con Java 17, Spring Boot, MariaDB, Maven, Tomcat y React. Diseño y ejecución de pruebas, depuración, optimización backend y despliegue en servidor.',
         },
         {
-            date: '2025',
-            title: 'Curso IBM: Desarrollo de Software e IA',
-            description: 'Certificación en principios de desarrollo de software y aplicaciones de inteligencia artificial, completado con éxito.',
+            date: '2026',
+            title: 'CFGS Desarrollo de Aplicaciones Web',
+            description: 'IES Isidra de Guzmán · Formación especializada en frontend, backend, bases de datos, control de versiones y despliegue de aplicaciones.',
+        },
+        {
+            date: '2027',
+            title: 'INFP01 · Big Data',
+            description: 'IES Clara del Rey · Formación prevista en procesamiento de datos, analítica, Hadoop, Spark y bases de datos no relacionales.',
+        },
+        {
+            date: '2022',
+            title: 'Bachillerato de Ciencias',
+            description: 'IES Grande Covián · Base científica e tecnológica orientada a la resolución de problemas y el razonamiento analítico.',
         },
         {
             date: '2017 - 2019',
-            title: 'Servidor Privado Nostale - Proyecto Personal',
-            description: 'Desarrollo de un servidor privado de Nostale junto con amigos. Experiencia en gestión de bases de datos con Navicat, scripting, administración de servidores y trabajo colaborativo.',
+            title: 'Servidor privado Nostale · Proyecto personal',
+            description: 'Gestión de bases de datos con Navicat, scripting, administración de servidores y trabajo colaborativo en equipo.',
         },
     ];
 
