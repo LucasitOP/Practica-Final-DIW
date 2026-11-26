@@ -1,6 +1,8 @@
 import RetroDecorations from '../../components/RetroDecorations';
 
 export default function About() {
+    const withBase = (path) => `${import.meta.env.BASE_URL}${path}`;
+
     return (
         <section id="sobre-mi" className="group retro-section retro-bg-void text-violet-50">
             <div className="container-custom">
@@ -25,7 +27,7 @@ export default function About() {
                             <a href="#contacto" className="btn-primary">
                                 Contacta conmigo
                             </a>
-                            <a href="/CV_Lucas_Adrian_Timoc.pdf" download className="btn-secondary">
+                            <a href={withBase('CV_Lucas_Adrian_Timoc.pdf')} download className="btn-secondary">
                                 Descargar CV
                             </a>
                             <a href="#proyectos" className="btn-secondary">
@@ -38,7 +40,7 @@ export default function About() {
                         <div className="relative w-full max-w-md">
                             <div className="w-full aspect-square rounded-3xl shadow-2xl shadow-black/40 p-1 overflow-hidden border border-violet-200/20 bg-gradient-to-br from-violet-300/20 via-emerald-300/10 to-slate-200/20 animate-floatGlow">
                                 <img
-                                    src="/img/perfil.jpeg"
+                                    src={withBase('img/perfil.jpeg')}
                                     alt="Foto de Lucas Timoc"
                                     className="w-full h-full rounded-3xl object-cover grayscale-[15%] contrast-110"
                                 />
